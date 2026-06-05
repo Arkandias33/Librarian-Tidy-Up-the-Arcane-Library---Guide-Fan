@@ -16,12 +16,6 @@ Il liste les **31 catégories (étagères)** et les **400 collections** du jeu, 
 - 📑 **Menu de navigation** : saute directement à n'importe quelle section (1A → 2Q).
 - 🖨️ **Impression propre** : mise en page optimisée pour l'export PDF.
 
-## 🌐 Activer la version en ligne (GitHub Pages)
-
-1. Dans le dépôt : **Settings → Pages**.
-2. *Source* : `Deploy from a branch`, branche `main`, dossier `/ (root)`, puis **Save**.
-3. Au bout d'une minute, le guide est accessible à :
-   `https://arkandias33.github.io/Librarian-Tidy-Up-the-Arcane-Library---Guide-Fan/Librarian_Guide_FR.html`
 
 ## 📑 Sources des données
 
